@@ -10,7 +10,7 @@
 
 ## 怎么用
 
-1. 下载 [`mutesee-gateway-config.json`](mutesee-gateway-config.json)（点右上角 Raw 或下载按钮）。
+1. 在本仓库文件列表中点开 `mutesee-gateway-config.json`，用 Raw 或下载按钮保存。
 2. 打开 MuteSee → **设置 → 音源 → 内置音源网关 → 导入配置**。
 3. 粘贴 JSON 内容，或点「选择 JSON 文件」选中下载的文件，再点「校验并导入」。
 4. 弹窗显示「网关已配置」即可使用内置平台；以后配置更新时重复以上步骤即可整份覆盖。
